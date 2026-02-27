@@ -1,3 +1,5 @@
+# Rust Actix Web Test API
+
 Run:
 ```bash
 # Will print all logs
